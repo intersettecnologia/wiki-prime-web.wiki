@@ -5,8 +5,9 @@ Transporte/gestão de tarefas:
 O sistema abrirá o calendário com o mês corrente para cadastro de novas tarefas ou consultar tarefas agendadas.
 * Criando uma nova tarefa;
 * Clicar no dia desejado;
-* O sistema abrirá a janela abaixo:<br/>
-![image](https://github.com/user-attachments/assets/df21baaf-df4a-4167-92b3-b5f9d9473277)<br/>
+* O sistema abrirá a janela abaixo:
+
+![image](https://github.com/user-attachments/assets/df21baaf-df4a-4167-92b3-b5f9d9473277)
 
 * **Título**: informar um título para a tarefa;
 * **Responsável**: informar o responsável que executará essa tarefa (deve estar cadastrado no sistema como funcionário);
@@ -16,16 +17,23 @@ O sistema abrirá o calendário com o mês corrente para cadastro de novas taref
 * **Exige anexo?**: caso seja obrigatório o responsável anexar alguma evidencia na aba de anexos antes de finalizar a tarefa, marcar este campo;
 * **Descrição da atividade**: descrever a(s) atividade(s) a serem executadas pelo responsável selecionado;
 * Clicar no botão salvar.
- 
+
+![image](https://github.com/user-attachments/assets/9246f715-02d7-4e43-bc7e-87ca9f15e2f0)
+
 Após salvar a tarefa o sistema disponibilizará uma nova aba denominada “reserva”, nela o responsável poderá agendar/reservar um veiculo para execução da tarefa de sua responsabilidade.
  
-	Clicar na aba reserva (somente se a tarefa necessitar de veículo para execução);
-	Req. Veículo: marcar este campo, o sistema mostrará todos os veículos disponíveis no departamento de frota;
-	Veiculo: o usuário poderá consultar pelo numero operacional o veiculo que deseja utilizar na execução da tarefa;
+![image](https://github.com/user-attachments/assets/a35ff504-5f21-463c-aa20-5914d7d71df5)
+
+* Clicar na aba reserva (somente se a tarefa necessitar de veículo para execução);
+* Req. Veículo: marcar este campo, o sistema mostrará todos os veículos disponíveis no departamento de frota;
+* Veiculo: o usuário poderá consultar pelo numero operacional o veiculo que deseja utilizar na execução da tarefa;
+
 Ao localizar o veiculo desejado o responsável deverá verificar se o veiculo está disponível para utilização, em caso positivo basta efetuar um duplo click na linha desejada.
  
-	As informações da tarefa aparecerão na parte de cima do grid, basta clicar no botão salvar.
+* As informações da tarefa aparecerão na parte de cima do grid, basta clicar no botão salvar.
  
+![image](https://github.com/user-attachments/assets/2a98e53a-e6e3-4146-9b89-3412cf5d804d)
+
 Observações importantes:
 1.	O responsável deverá observar se o veiculo está disponível para utilização (sem reserva o grid estará com as linhas em branco);
 2.	Caso as linhas estejam preenchidas, o responsável deverá observar a cidade e a coluna “vagas” cada veículo tem uma quantidade de vagas disponíveis, observem se essa coluna está 0 de X, caso esteja X de X é porque não possui mais vagas disponíveis no veículo;
