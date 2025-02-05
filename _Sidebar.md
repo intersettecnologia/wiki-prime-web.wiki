@@ -51,3 +51,13 @@
 * Registro RE
 * Suporte DS
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
+
+
+
+### Almoxarifado
+* Entrada Material
+* SESMT
+* Elétrico
+* Transferência
+* Inventário
+* Estoque SAP
