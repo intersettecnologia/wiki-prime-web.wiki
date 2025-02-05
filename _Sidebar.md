@@ -98,3 +98,13 @@
 * Gasto Veículo
 * Gestão de Tarefas
 
+### Recursos Humanos
+* Afastamento
+* Recrutamento
+* Exames
+* Vacinas
+* Cursos
+* Sanções Disciplinares
+
+
+
