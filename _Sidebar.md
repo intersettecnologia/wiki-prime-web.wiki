@@ -39,4 +39,4 @@
 * Pressão Sonora
 * Requisitos Legais
 * Treinamentos
-* Gestão de Tarefas
+* [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
