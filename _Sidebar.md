@@ -52,8 +52,6 @@
 * Suporte DS
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
-
-
 ### Almoxarifado
 * Entrada Material
 * SESMT
@@ -61,3 +59,15 @@
 * Transferência
 * Inventário
 * Estoque SAP
+
+### Manutenção
+* Acompanhar Serviço
+* Serviços Mobile
+* Substuição Trafo
+* Turno
+* Escalas
+* Plano Intervenção
+* Produção AS
+
+
+
