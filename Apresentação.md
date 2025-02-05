@@ -19,4 +19,6 @@ Continuar e ser ainda mais reconhecida no mercado goiano e brasileiro, no seguim
 * Responsabilidade
 * Visão
 
+![image](https://github.com/user-attachments/assets/94acdb15-cc55-4f0b-b49c-443385e13895)
+
 
