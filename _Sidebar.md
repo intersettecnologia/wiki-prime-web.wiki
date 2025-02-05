@@ -1,4 +1,4 @@
-# Caastro
+# Cadastro
 ## Empresa / Matriz
 ## Filial/Obra
 ## Fornecedor
