@@ -34,42 +34,57 @@ Ao localizar o veiculo desejado o responsável deverá verificar se o veiculo es
  
 ![image](https://github.com/user-attachments/assets/2a98e53a-e6e3-4146-9b89-3412cf5d804d)
 
-Observações importantes:
+**Observações importantes**:
 1.	O responsável deverá observar se o veiculo está disponível para utilização (sem reserva o grid estará com as linhas em branco);
 2.	Caso as linhas estejam preenchidas, o responsável deverá observar a cidade e a coluna “vagas” cada veículo tem uma quantidade de vagas disponíveis, observem se essa coluna está 0 de X, caso esteja X de X é porque não possui mais vagas disponíveis no veículo;
 3.	Caso a coluna vaga esteja 1 de 2 por exemplo, o responsável poderá clicar em “reservar mais vaga” e salvar ou seja, ele utilizará o veículo com outro responsável por outra tarefa;
 4.	Clicar no botão salvar.
-Departamento de frotas:
+## Departamento de frotas
 Após os responsáveis reservarem os veículos o departamento de frota deverá acessar o sistema e consultar com um dia de antecedência as tarefas agendadas com reserva de veículo, consultar da seguinte forma:
  
-	Reserva veículo: neste campo o departamento de frota deverá pode deixar    aparecerá todas as tarefas agendadas, marcado com   aparecerá somente as tarefas com reserva veículo e marcado com   aparecerá todos as tarefas sem reserva de veiculos;
-	Clicar no botão consultar;
+![image](https://github.com/user-attachments/assets/7d4a793b-6343-48d9-ba99-4623ac548e8b)
+
+* Reserva veículo: neste campo o departamento de frota deverá pode deixar    aparecerá todas as tarefas agendadas, marcado com   aparecerá somente as tarefas com reserva veículo e marcado com   aparecerá todos as tarefas sem reserva de veiculos;
+* Clicar no botão consultar;
  
+![image](https://github.com/user-attachments/assets/712b90ee-34c8-452b-9aea-4a6bf25ffd9c)
+
 O sistema mostrará todos as tarefas no calendário para o mês informado na consulta com as seguintes cores de alerta:
-	Verde: tarefa no prazo;
-	Amarelo: Finalizado;
-	Laranja: fora do prazo;
-	Vermelho: finalizado fora do prazo.
+* Verde: tarefa no prazo;
+* Amarelo: Finalizado;
+* Laranja: fora do prazo;
+* Vermelho: finalizado fora do prazo.
 Os usuários podem clicar em cima do dia e tarefa desejada para visualizar e realizar as tratativas necessárias.
-Transporte/gestão tarefas/aba entrega/devolução:
+
+**Transporte/gestão tarefas/aba entrega/devolução:**
  
+![image](https://github.com/user-attachments/assets/8819bc86-7cec-4bbb-8f60-6dbfc9e36242)
+
 Somente o pessoal do departamento de frota poderá entregar e/ou devolver os veículos, ou seja, a aba acima só pode ser acessada por usuários que possuir a permissão “Gestão de Tarefas – Veiculo”.
 Quando o motorista chegar para pegar o veiculo o departamento de frota deve acessar o sistema/transporte/gestão de tarefas/aba entrega/devolução e informar os seguintes dados:
-	Data/hora entrega: informar a data/hora de entrega do veículo ao responsável;
-	KM inicial: informar o km no momento da entrega do veículo ao responsável;
-	Responsável entrega: campo será preenchido automaticamente com o usuário logado;
-	Observação entrega: informar uma observação relevante na entrega do veículo (exemplo: responsável informou que o carro está com avaria);
+* Data/hora entrega: informar a data/hora de entrega do veículo ao responsável;
+* KM inicial: informar o km no momento da entrega do veículo ao responsável;
+* Responsável entrega: campo será preenchido automaticamente com o usuário logado;
+* Observação entrega: informar uma observação relevante na entrega do veículo (exemplo: responsável informou que o carro está com avaria);
+
 Após o responsável executar as tarefas, o mesmo deverá devolver o veiculo ao departamento de frota para que a devolução seja registrada com as seguintes informações:
-	Data/hora devolução: informar a data/hora de devolução do veículo ao departamento de frota;
-	KM final: informar o km no momento da devolução do veículo ao departamento de frota;
-	Responsável devolução: campo será preenchido automaticamente com o usuário logado;
-	Observação devolução: informar uma observação relevante na devolução do veículo (exemplo: departamento de frota observou que tem avaria no carro);
+* Data/hora devolução: informar a data/hora de devolução do veículo ao departamento de frota;
+* KM final: informar o km no momento da devolução do veículo ao departamento de frota;
+* Responsável devolução: campo será preenchido automaticamente com o usuário logado;
+* Observação devolução: informar uma observação relevante na devolução do veículo (exemplo: departamento de frota observou que tem avaria no carro);
+
 Somente o responsável principal poderá finalizar uma tarefa, desde que a aba de entregue/devolvido esteja devidamente preenchida.
+
 Antes de finalizar será necessário inserir um anexo de evidencia e colocar uma observação da tarefa.
-Tarefa finalizada:
+
+**Tarefa finalizada:**
  
-Tarefa com entrega/devolução devidamente preenchidos pelo departamento de frota:
+![image](https://github.com/user-attachments/assets/11c1778d-4ce4-4846-8f2e-f41807140516)
+
+**Tarefa com entrega/devolução devidamente preenchidos pelo departamento de frota:**
  
+![image](https://github.com/user-attachments/assets/0d605f56-4b27-472c-be71-8c72229cee5d)
+
 Após finalizar a tarefa a mesmo não poderá ser mais editada, portanto, fiquem atentos ao finalizar uma tarefa.
 
 
