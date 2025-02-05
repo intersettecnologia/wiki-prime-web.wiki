@@ -79,3 +79,14 @@
 * Estoque Detalhado
 * Gestão de Tarefas
 
+### Segurança
+* Intervenção Segura
+* Formulários SESMT
+* Treinamento
+* DDSMQ
+* Registro Acidente
+* Gestão Documentos
+* Documentos SSO
+* Check List
+* Gestão de Tarefas
+
