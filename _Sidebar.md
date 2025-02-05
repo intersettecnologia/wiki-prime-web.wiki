@@ -106,5 +106,9 @@
 * Cursos
 * Sanções Disciplinares
 
-
-
+### Power BI
+* Gestão de RH
+* Gestão de Segurança
+* Controle de Serviços
+* Gestão de Transporte
+* Análise de Produção
