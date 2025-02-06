@@ -14,6 +14,7 @@
 
 * Escalas (o gestor deve criar as escalas para as equipes de acordo com a escala enviada a concessionária, as equipe só podem abrir turno no mobile se possuir escala cadastrada no web)
 
+
 * Plano Intervenção (os gestores elaboram os planos de intervenção para as equipes de acordo com a visita pre-APR realizada em campo para iniciar as programações e SIs)
 
 * Produção AS (relatório impresso em PDF das produções de um deter minado periodo)
