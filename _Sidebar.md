@@ -66,7 +66,7 @@
 * Inventário
 * Estoque SAP
 
-### Manutenção
+### [Manutenção](https://github.com/intersettecnologia/wiki-prime-web/wiki/Manuten%C3%A7%C3%A3o-Preventiva-e-Corretiva)
 * Acompanhar Serviço
 * Serviços Mobile
 * Substuição Trafo
