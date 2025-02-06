@@ -58,7 +58,7 @@
 * O&M - Operacional
 * Notas Técnicas
 
-### Almoxarifado
+### [Almoxarifado](https://github.com/intersettecnologia/wiki-prime-web/wiki/Almoxarifado)
 * Entrada Material
 * SESMT
 * Elétrico
