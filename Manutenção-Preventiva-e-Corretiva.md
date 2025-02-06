@@ -4,7 +4,7 @@
 
 **Manutenção**
 
-* Acompanhar Serviço (valida a produção dos serviços de manutenção executados em campo atrvez do mobile e caso seja necessário emvia atraves de Webservice para a concessionaria)
+* Acompanhar Serviço (valida a produção dos serviços de manutenção executados em campo atraves do mobile e caso seja necessário envia atraves de Webservice para a concessionaria)
 
 * Serviços Mobile (recebe os serviços emergenciais, comerciais, corte religa, perdas e micelanias executados no mobile, o gestor valida os serviços e materiais para confrontar com o da cocessionária antes de faturar)
 
