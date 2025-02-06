@@ -41,7 +41,7 @@
 * Treinamentos
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
-### SGI
+### [SGI](https://github.com/intersettecnologia/wiki-prime-web/wiki/C-%E2%80%90-SGI-Qualidade)
 * Certificações
 * Documentos Externos
 * Fluxo de processos
