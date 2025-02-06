@@ -24,7 +24,7 @@
 *  Bairro
 *  Notificação
 
-### [Meio Ambiente](https://github.com/intersettecnologia/wiki-prime-web/wiki/B-%E2%80%90-Meio-Ambiente)
+### [Meio Ambiente](https://github.com/intersettecnologia/wiki-prime-web/wiki/Meio-Ambiente)
 * ASV - Licença Supressão Vegetal
 * CTF
 * Gestão de LPU
@@ -41,7 +41,7 @@
 * Treinamentos
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
-### [SGI](https://github.com/intersettecnologia/wiki-prime-web/wiki/C-%E2%80%90-SGI-Qualidade)
+### [SGI](https://github.com/intersettecnologia/wiki-prime-web/wiki/SGI-Qualidade)
 * Certificações
 * Documentos Externos
 * Fluxo de processos
