@@ -10,9 +10,9 @@
      * Almoxarifado
      * Estoque
 
-Almoxarifado (possibilita o atebndimento das requisição nos status de: aberto, separado, atendido, finalizado e cancelado)
+**Almoxarifado** (possibilita o atebndimento das requisição nos status de: aberto, separado, atendido, finalizado e cancelado)
 
-Estoque de EPI/EPC (mapa de entradas, saídas e saldo no estoque)
+**Estoque de EPI/EPC **(mapa de entradas, saídas e saldo no estoque)
 
 **Elétrico (saída de materiais elétricos)**
 
@@ -24,15 +24,15 @@ Estoque de EPI/EPC (mapa de entradas, saídas e saldo no estoque)
      * Movimentação
      * Sucata Material
 
-Almoxarifado (possibilita o atebndimento das requisição nos status de: aberto, separado, atendido, finalizado e cancelado)
+**Almoxarifado** (possibilita o atebndimento das requisição nos status de: aberto, separado, atendido, finalizado e cancelado)
 
-Estoque de EPI/EPC (mapa de entradas, saídas e saldo no estoque)
+**Estoque de EPI/EPC** (mapa de entradas, saídas e saldo no estoque)
 
-Movimentação (mapa das movimentações entre os estoques)
+**Movimentação** (mapa das movimentações entre os estoques)
 
-Transferencia (permite a transferencia de materiais de um estoque para outro)
+**Transferencia** (permite a transferencia de materiais de um estoque para outro)
 
-Inventário (permite a realização de invetario dos materiais do estoque fisico e sistema)
+**Inventário** (permite a realização de invetario dos materiais do estoque fisico e sistema)
 
-Estoque SAP (permite a comparação dos estoque SAP da concessionaria com o da parceira em tempo real)
+**Estoque SAP** (permite a comparação dos estoque SAP da concessionaria com o da parceira em tempo real)
  
