@@ -52,6 +52,12 @@
 * Suporte DS
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
+### Instrução de Trabalho
+* HSEQ - SESMT
+* NCO - Comercial
+* O&M - Operacional
+* Notas Técnicas
+
 ### Almoxarifado
 * Entrada Material
 * SESMT
