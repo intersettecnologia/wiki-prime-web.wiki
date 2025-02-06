@@ -15,6 +15,7 @@ Almoxarifado (possibilita o atebndimento das requisição nos status de: aberto,
 Estoque de EPI/EPC (mapa de entradas, saídas e saldo no estoque)
 
 **Elétrico (saída de materiais elétricos)**
+
      * Requisição Material
      * Almoxarifado
      * Estoque
