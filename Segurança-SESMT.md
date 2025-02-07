@@ -22,7 +22,17 @@ Apos preenchido é enviado ao App mobile para alcançar as equipes que estão lo
 
 **Gestão Documentos** (neste menu é possível inserir documentos relativos segurança do trabalho, é um GED - Gerenciador de documentos).
 
-**Documentos SSO**
+**Documentos SSO** (O SSO (Saúde e Segurança Ocupacional) em uma empresa tem o objetivo de proteger a integridade física e mental dos trabalhadores, garantindo um ambiente de trabalho seguro. Ele previne acidentes, reduz riscos, melhora a qualidade de vida dos colaboradores e assegura o cumprimento das normas de segurança e regulamentações trabalhistas).
+
+Tipos de Registros para Controle:
+
+Registro de Acidentes e Incidentes – Para análise e prevenção de riscos.
+Fichas de EPI (Equipamentos de Proteção Individual) – Controle da entrega e uso adequado, que podem ser enviadas ao App mobile para as devidas inspeções.
+Treinamentos e DDS (Diálogo Diário de Segurança) – Registro de capacitações e orientações.
+Relatórios de Inspeção de Segurança – Monitoramento do ambiente de trabalho.
+Atestados de Saúde Ocupacional (ASO) – Controle de exames admissionais, periódicos e demissionais.
+Permissão de Trabalho (PT) – Registros para atividades de risco, como trabalho em altura ou espaço confinado.
+Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados para o App mobile para caso exista alguma blitz seja possível mostrar que os laudos estão de acordo.
 
 **Check List**
 
