@@ -97,7 +97,8 @@
 * [Check List](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#check-list)
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#gest%C3%A3o-de-tarefas)
 
-### Transporte
+### [Transporte](https://github.com/intersettecnologia/wiki-prime-web/wiki/Frota-Transportes)
+
 * Solicitação Compra
 * Ordem de Compra
 * Abastecimento
