@@ -14,4 +14,4 @@
 
 * Gasto Veículo(registra todos os gastos com veiculos e compara com os faturamentos mensais de cada veiculo, assim o gestor verifica se o veiculo está dando lucro ou despesa).
 
-* Gestão de Tarefas
+* Gestão de Tarefas (vide menu com mais detalhes).
