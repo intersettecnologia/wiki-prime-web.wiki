@@ -122,7 +122,7 @@
 * Gestão de Transporte
 * Análise de Produção
 
-**APP - Mobile - Premium**
+### [APP - Mobile - Premium](https://github.com/intersettecnologia/wiki-prime-web/wiki/App-%E2%80%90-Mobile-Premium)
 
 * Obras
 * Serviços executados
