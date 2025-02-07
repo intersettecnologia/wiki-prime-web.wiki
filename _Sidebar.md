@@ -88,14 +88,14 @@
 
 ### [Segurança](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT)
 * Intervenção Segura
-* Formulários SESMT
-* Treinamento
-* DDSMQ
-* Registro Acidente
-* Gestão Documentos
-* Documentos SSO
-* Check List
-* Gestão de Tarefas
+* [Formulários SESMT](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#formul%C3%A1rios-sesmt)
+* [Treinamento](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#treinamento)
+* [DDSMQ](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#ddsmq)
+* [Registro Acidente](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#registro-acidente)
+* [Gestão Documentos](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#gest%C3%A3o-documentos)
+* [Documentos SSO](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#documentos-sso)
+* [Check List](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#check-list)
+* [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT#gest%C3%A3o-de-tarefas)
 
 ### Transporte
 * Solicitação Compra
