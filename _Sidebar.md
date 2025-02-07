@@ -114,7 +114,8 @@
 * Cursos
 * Sanções Disciplinares
 
-### Power BI
+### [Power BI](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs)
+
 * Gestão de RH
 * Gestão de Segurança
 * Controle de Serviços
