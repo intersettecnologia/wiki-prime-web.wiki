@@ -4,20 +4,18 @@
 
 **### Segurança**
 
-Intervenção Segura
+**Formulários SESMT** (dentro deste formulário é possivel cadastrar **checklist de qualquer natureza**, **APR - Analise preliminar de risco de qualquer natureza**, **inspeção de segurança de qualquer natureza** e **britz de segurança de qualquer natureza**. Após cadastrados os formularios são enviados aos App mobile para serem respondidos pelas equipes/supevisores/tecnicos de segurança. Uma vez respondidos, os mesmos retornam para o web para tratamento. Estes formularios podem ser respondidos mesmo o mobile estando offline, quando pegar sinal de internet o mesmo envia as informações automaticamente para o web.
 
-Formulários SESMT
+**Treinamento**
 
-Treinamento
+**DDSMQ**
 
-DDSMQ
+**Registro Acidente**
 
-Registro Acidente
+**Gestão Documentos**
 
-Gestão Documentos
+**Documentos SSO**
 
-Documentos SSO
+**Check List**
 
-Check List
-
-Gestão de Tarefas
+**Gestão de Tarefas**
