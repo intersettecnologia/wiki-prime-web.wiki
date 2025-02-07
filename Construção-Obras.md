@@ -15,10 +15,10 @@ Programação Obra (é possivel realizar as programações da obras, serviços e
 
 ![image](https://github.com/user-attachments/assets/5f27fc00-e58c-4705-884c-86a05bef9dfe)
 
-Relatório Programação
+Relatório Programação (neste relatório é possivel verificar todas as programações por dia e equipe para que o gestor posso abservar se existe programação para todas as equipes ou não. Este controle é de extrema importanção visando a produtividade das equipes no mes corrente e subsequentes.
 
-Estoque Movimentação
+![image](https://github.com/user-attachments/assets/a09d1a72-30cc-4b17-abf4-0f402cbb2ae0)
 
-Estoque Detalhado
+Estoque Movimentação (acompanhe as movimentações de entradas e saidas de materiais por obra/projeto/ordem, deste for é possível comparar com o asbuilt realizado no Proj+).
 
-Gestão de Tarefas
+Gestão de Tarefas (vide menu com mais detalhes).
