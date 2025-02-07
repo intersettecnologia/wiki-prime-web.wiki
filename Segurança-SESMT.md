@@ -36,6 +36,18 @@ Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados
 
 ![image](https://github.com/user-attachments/assets/dcc65ddb-917a-4858-b722-878a7ab5beed)
 
-**Check List**
+**Check List** (O checklist nas empresas serve para padronizar processos, garantir conformidade com normas, prevenir falhas e aumentar a eficiência operacional).
+
+Onde se aplica:
+
+Segurança do Trabalho – Inspeção de EPIs, EPC, veiculos, máquinas e meio ambiente.
+Manutenção – Verificação de equipamentos e instalações.
+Qualidade – Controle de produtos e processos produtivos.
+Gestão de Estoque – Conferência de materiais, invetarios e suprimentos.
+Atendimento e Serviços – Padronização de protocolos e boas práticas.
+
+Todos os checklists após elaborados são enviados ao App mobile para que as equipes respondam com evidencias de fotos e assinaturas e depois é devolvidos para o web para gestão e controle das areas responsaveis.
+
+![image](https://github.com/user-attachments/assets/0156e0ac-72cb-4c02-b164-96c816771190)
 
 **Gestão de Tarefas**
