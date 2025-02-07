@@ -9,9 +9,11 @@ Controle de Obras (neste menu pode ser controlado todas as obras de investimento
 
 ![image](https://github.com/user-attachments/assets/cdc3b150-a3ff-44bd-92dc-12baf4227835)
 
-Ordem Serviço - OS
+Ordem Serviço - OS (neste menu é possivel elaborar as ordens de serviços para as equipes sairem para realizar os trabalhos, a mesma após gerada o sistema envia por API para o mobile para a equipe selecionada para o trabalho).
 
-Programação Obra
+Programação Obra (é possivel realizar as programações da obras, serviços e manutenções preventivas, com inserção de tota a documentação relativa a obra. Toda programação é vinculada ao projeto/ordem, equipe, SI, requisição de materiais e ao supervisor, desta forma é possivel realizar rastreio de todas as informações de um projeto/ordem.
+
+![image](https://github.com/user-attachments/assets/5f27fc00-e58c-4705-884c-86a05bef9dfe)
 
 Relatório Programação
 
