@@ -18,9 +18,9 @@ Apos preenchido é enviado ao App mobile para alcançar as equipes que estão lo
 
 ![image](https://github.com/user-attachments/assets/dd74ccaa-0159-4f2d-a4aa-776fa85611f1)
 
-**Registro Acidente**
+**Registro Acidente** (O registro de acidentes e incidentes em uma empresa serve para identificar, analisar e prevenir riscos no ambiente de trabalho. Ele permite a investigação das causas, ajuda a implementar medidas corretivas e melhora a segurança dos colaboradores. Além disso, é essencial para cumprir normas regulamentadoras e evitar futuras ocorrências). Deste cadastro é possível montar BIs para acompanhamento e encaminhar aos orgãos reguladores e a concessionária.
 
-**Gestão Documentos**
+**Gestão Documentos** (neste menu é possível inserir documentos relativos segurança do trabalho, é um GED - Gerenciador de documentos).
 
 **Documentos SSO**
 
