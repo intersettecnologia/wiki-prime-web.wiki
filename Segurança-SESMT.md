@@ -55,4 +55,5 @@ Todos os checklists após elaborados são enviados ao App mobile para que as equ
 
 ![image](https://github.com/user-attachments/assets/0156e0ac-72cb-4c02-b164-96c816771190)
 
-## Gestão de Tarefas (vide menu com mais detalhes).
+## Gestão de Tarefas
+Vide menu com mais detalhes.
