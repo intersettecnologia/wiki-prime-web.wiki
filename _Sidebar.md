@@ -86,7 +86,7 @@
 * Estoque Detalhado
 * Gestão de Tarefas
 
-### Segurança
+### [Segurança](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT)
 * Intervenção Segura
 * Formulários SESMT
 * Treinamento
