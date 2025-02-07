@@ -26,13 +26,13 @@ Apos preenchido é enviado ao App mobile para alcançar as equipes que estão lo
 
 Tipos de Registros para Controle do SSO:
 
-Registro de Acidentes e Incidentes – Para análise e prevenção de riscos.
-Fichas de EPI (Equipamentos de Proteção Individual) – Controle da entrega e uso adequado, que podem ser enviadas ao App mobile para as devidas inspeções.
-Treinamentos e DDS (Diálogo Diário de Segurança) – Registro de capacitações e orientações.
-Relatórios de Inspeção de Segurança – Monitoramento do ambiente de trabalho.
-Atestados de Saúde Ocupacional (ASO) – Controle de exames admissionais, periódicos e demissionais.
-Permissão de Trabalho (PT) – Registros para atividades de risco, como trabalho em altura ou espaço confinado.
-Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados para o App mobile para caso exista alguma blitz seja possível mostrar que os laudos estão de acordo.
+* Registro de Acidentes e Incidentes – Para análise e prevenção de riscos.
+* Fichas de EPI (Equipamentos de Proteção Individual) – Controle da entrega e uso adequado, que podem ser enviadas ao App mobile para as devidas inspeções.
+* Treinamentos e DDS (Diálogo Diário de Segurança) – Registro de capacitações e orientações.
+* Relatórios de Inspeção de Segurança – Monitoramento do ambiente de trabalho.
+* Atestados de Saúde Ocupacional (ASO) – Controle de exames admissionais, periódicos e demissionais.
+* Permissão de Trabalho (PT) – Registros para atividades de risco, como trabalho em altura ou espaço confinado.
+* Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados para o App mobile para caso exista alguma blitz seja possível mostrar que os laudos estão de acordo.
 
 ![image](https://github.com/user-attachments/assets/dcc65ddb-917a-4858-b722-878a7ab5beed)
 
@@ -40,11 +40,11 @@ Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados
 
 Onde se aplica:
 
-Segurança do Trabalho – Inspeção de EPIs, EPC, veiculos, máquinas e meio ambiente.
-Manutenção – Verificação de equipamentos e instalações.
-Qualidade – Controle de produtos e processos produtivos.
-Gestão de Estoque – Conferência de materiais, invetarios e suprimentos.
-Atendimento e Serviços – Padronização de protocolos e boas práticas.
+* Segurança do Trabalho – Inspeção de EPIs, EPC, veiculos, máquinas e meio ambiente.
+* Manutenção – Verificação de equipamentos e instalações.
+* Qualidade – Controle de produtos e processos produtivos.
+* Gestão de Estoque – Conferência de materiais, invetarios e suprimentos.
+* Atendimento e Serviços – Padronização de protocolos e boas práticas.
 
 Todos os checklists após elaborados são enviados ao App mobile para que as equipes respondam com evidencias de fotos e assinaturas e depois é devolvidos para o web para gestão e controle das areas responsaveis.
 
