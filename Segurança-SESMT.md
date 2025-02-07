@@ -8,9 +8,15 @@
 
 ![image](https://github.com/user-attachments/assets/c14ad99c-8473-4eee-bf43-a28b7a353a77)
 
-**Treinamento**
+**Treinamento** (Neste menu pode ser cadastrados todos os treinamentos realizados por todas os funcionarios da empresa, pode ser inserido as evidencias, tais como lista de presença e certificados. Estes documentos podem ser enviados para o App mobile caso seja necessário.
 
-**DDSMQ**
+**DDSMQ** (O DDS (Diálogo Diário de Segurança, Meio Ambiente e Qualidade) é uma prática adotada nas empresas para reforçar a cultura de segurança no trabalho. Consiste em breves reuniões diárias antes do início das atividades, onde são discutidos temas como prevenção de acidentes, boas práticas, uso correto de EPIs e procedimentos de segurança.
+
+Seu principal objetivo é conscientizar os colaboradores sobre riscos no ambiente de trabalho, reduzindo incidentes e promovendo um ambiente mais seguro e produtivo.
+
+Apos preenchido é enviado ao App mobile para alcançar as equipes que estão longe da base, para isso possui regras para que os funcionários realmente assintam todo o conteudo, tais como: é obrigatório assistir a videos, ler documentos e ao final precisa responder a um quetionário sobre o tema abordado. Após realizado o DDS o mobile envia as informações para o web, onde é realizado o tratamento e calculado a taxa de contato (alcanse de funcionarios e equipe)).
+
+![image](https://github.com/user-attachments/assets/dd74ccaa-0159-4f2d-a4aa-776fa85611f1)
 
 **Registro Acidente**
 
