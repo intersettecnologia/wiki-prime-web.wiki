@@ -135,3 +135,11 @@
 * SGI
 * Intervenção segura
 * Inspeções de segurança
+
+
+### [Inteligência Artificial]
+
+* Fiscalização através de imagens
+* Verificação de serviços executados
+* ChatBot com dados de procedimentos
+
