@@ -80,6 +80,39 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 
 * As abas de grafico e solicitação de compras foram desabilitados, colocadas em outro menu do sistema, que será visto logo abaixo.
 
+## Cadastro/Usuários
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+![image](https://github.com/user-attachments/assets/6ae3ee20-cb66-487b-be09-450a1cc3991d)
+
+* Grupo usuário: este menu serve para criar os grupos onde serão liberados as permissões para os usuários do sistema, baste dar nome ao grupo e salvar.
+
+![image](https://github.com/user-attachments/assets/c4cdf60d-cc0f-4b87-bece-d1ccd3caea90)
+
+* Usuário: defina um nome ou matrícula para o usuário acessar o sistema (até 10 caracteres com letras e/ou números);
+* Usuário/senha: definir uma senha para o usuário acessar o sistema, a senha deve conter uma letra maiúscula, uma letra minúscula, número e caractere especial;
+* Pessoa: Informar o nome do funcionário que foi cadastrado no formulário de cadastro de funcionários;
+* E-mail: Vem de forma automática, desde que esteja cadastrado no formulário de cadastro de funcionário;
+* Empresa/obra: Informar o centro de custo, ou seja, empresa matriz ou filial previamente cadastrada no sistema;
+* Perfil: Selecionar o perfil de acordo com o organograma da empresa;
+* Ativo: Deixar marcado este campo, caso o funcionário seja desligado da empresa, este campo deverá ser desmarcado para inativá-lo.  Clicar em salvar.
+
+![image](https://github.com/user-attachments/assets/ca458b0e-cdc3-4e91-a4c0-e0906978c329)
+
+## Cadastro/Usuário/Permissão
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+* As permissões permitem que cada grupo de usuário acessem partes ou o sistema inteiro, todas as funções do sistema estão nas ABAs administrativo, finaceira, relatório, BI, estoque, segurança, recursos humadnos e engenharia.
+
+![image](https://github.com/user-attachments/assets/0ac3d2b3-c006-48bd-bde4-24dcdf1188aa)
+
+
+
+
 
 
 
