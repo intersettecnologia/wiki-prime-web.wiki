@@ -154,9 +154,16 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 * Derivada: marcar se for uma UP derivada do PROJ+.
 * Desconsiderar peso: marcar essa opção se o peso dos materiais forem ser somados no almoxarifado nas saidas de materiais.
 * UP ativa: marcar para ativar e desativar uma UP.
-* Abas de produtos e serviço: insira os produtos/materiais e os serviços/US na UP, desta forma o sistema irá separar materiais de serviços quando uma UP for utilizada e saberá se será ODI e ou ODD.
+* Abas de produtos e serviço: insira os produtos/materiais e os serviços/US na UP, desta forma o sistema irá separar materiais de serviços quando uma UP for utilizada e saberá se será ODI e ou ODD. Após selecionar produto e serviço, clicar no botão 
+![image](https://github.com/user-attachments/assets/58e2a130-36b3-418c-be50-4fc930836402)
 * Clicar em salvar.
 
+## Cadastro/contrato de serviço
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+![image](https://github.com/user-attachments/assets/990af339-1484-4437-baab-7dead770cc40)
 
 
 
