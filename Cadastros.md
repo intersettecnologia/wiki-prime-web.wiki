@@ -246,7 +246,20 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 
 * Neste menu é para visualizar o cadastro de cidades do brasil, visulaização.
 
+## Almoxarifado
 
+![image](https://github.com/user-attachments/assets/6604c29b-e526-4b0f-8ba0-e87bfd5aedbf)
+
+* Código: gerado automaticamente pelo sistema;
+* Fornecedor entrada: centro de custo da empresa, caso tenha sido cadastrado no menu cadastro/cliente jurídico, selecionar;
+* Empresa/obra/estoque: selecionar o almoxarifado que o material entrará na empresa, deve estar cadastrado as filiais obra no menu de cadastro;
+* Tipo movimentação: selecionar o tipo de materiais será ingressado no sistema, EPI, EPC, ferramentas ou materiais elétricos;
+* Data entrada: automático;
+* Número ordem de compra: informar caso o material tenha como comprado de algum fornecedor que não seja concessionária;
+* Data ordem de compra e NF: informar caso seja preenchido o campo anterior;
+* Observação: caso seja necessária alguma informação adicional na entrada dos produtos;
+* Botão importar arquivo de produto: realizar a importação de produtos de forma massiva através de planilha Excel em formato xls. Clicar em salvar.
+ 
 
 
 
