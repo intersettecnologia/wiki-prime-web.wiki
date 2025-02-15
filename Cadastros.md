@@ -53,6 +53,7 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
 Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
 
+* Código: gerado automaticamente pelo sistema.
 * Entrada de dados: inserir as informações solicitadas na tela e clicar em salva. 
 * Nº operacional: Após salvar os dados do veiculo, o usuário deverá informar o numero operacional do veiculo (RCC8D58) por exemplo, depois clicar em salvar.
 
@@ -91,6 +92,7 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 
 ![image](https://github.com/user-attachments/assets/c4cdf60d-cc0f-4b87-bece-d1ccd3caea90)
 
+* Código: gerado automaticamente pelo sistema.
 * Usuário: defina um nome ou matrícula para o usuário acessar o sistema (até 10 caracteres com letras e/ou números);
 * Usuário/senha: definir uma senha para o usuário acessar o sistema, a senha deve conter uma letra maiúscula, uma letra minúscula, número e caractere especial;
 * Pessoa: Informar o nome do funcionário que foi cadastrado no formulário de cadastro de funcionários;
@@ -117,6 +119,7 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 
 ![image](https://github.com/user-attachments/assets/468bceac-db0b-42df-9fec-e514a6c41165)
 
+* Código: gerado automaticamente pelo sistema.
 * Tipo cadastro: deve ser selecionado se o cadastro será serviço, (US, baremos, etc...), serviço mobile (serviços que serão enviados ao App mobile) e serviço ordem compra (somente para criação de ordem de compra na frota).
 * Código SAP: código gerado por qualquer outro sistema, exemplo OPER, CBILL, SGT, GS ou da propria empresa que utiliza o sistema.
 * Descrição: descreva o no me do serviço de forma clara e suscinta.
@@ -133,6 +136,27 @@ Em todos os menus possuem a opção de consultar os dados já cadastrados, basta
 * Exige material: os serviços que exigem instalação de materiais devem ser marcados como "sim", desta forma o usuário não conseguirá lançar serviços sem pelo menos um materiail vinculado.
 * Serviço mobile: marcar este campo caso o serviço possa aparecer no mobile para utilização em campo (marcar sempre que o tipo de serviço for serviço mobile).
 * Clicar em salvar.
+
+## Unidade de projeto - UP
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar. Unidade de projeto é a mesma utilizada no sistema que elabora projetos de MT/BT PROJ+, dentro de cada UP pode conter materiais e ou serviços.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+![image](https://github.com/user-attachments/assets/2f998878-e7d1-400b-b951-c3c4447ab9b1)
+
+* Código: gerado automaticamente pelo sistema.
+* Sigla: essa deve ser definida pelo usuário de cadastro, porem deve respeitar as siglas do sistema PROJ+, porem pode ser criadas UPs para qualquer finalidade que não seja projeto.
+* Descrição: descreva o nome da unidade de projeto de forma objetica e suscinta.
+* Resumo: caso queria inserir um resumo, este aparecerá no mobile de forma reduzida.
+* Unidade: informar a unidade da unidade de projeto (UN, KG M, etc...).
+* Tem UC: iformar se nessa unidade possui material que define UC - unidade de cadastro, isso permitirá que o sistema gere ODI/ODD de forma automática e sem erros.
+* SAP: m,arcar se essa unidade existir no SAP.
+* Derivada: marcar se for uma UP derivada do PROJ+.
+* Desconsiderar peso: marcar essa opção se o peso dos materiais forem ser somados no almoxarifado nas saidas de materiais.
+* UP ativa: marcar para ativar e desativar uma UP.
+* Abas de produtos e serviço: insira os produtos/materiais e os serviços/US na UP, desta forma o sistema irá separar materiais de serviços quando uma UP for utilizada e saberá se será ODI e ou ODD.
+* Clicar em salvar.
+
 
 
 
