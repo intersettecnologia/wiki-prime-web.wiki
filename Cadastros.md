@@ -384,6 +384,53 @@ Finalizado
 * Qtde não utilizada: é a diferença entre o atendido com o utilizado no mobile, se positivo a equipe tem de devolver para o almoxarifado.
 * Retorno ao estoque: a qtede não utilizada é devolvida para o estoque ao clicar em finalizar a requisição.
 
+Requisição impressa para assinatura do responsavel pela equipe
+
+![image](https://github.com/user-attachments/assets/868849b4-ea01-4d3c-bd94-b9fe06147403)
+
+![image](https://github.com/user-attachments/assets/2e583d6a-1f58-4551-8078-a08b21555c36)
+
+* ABA anexo: pode ser inserido todos os documento relativos a saida dos materiais, inclusive a requisição assinada.
+* Serviço mobile: todos os materiais utilizados pela equipe em campo são visualizados nessa ABA vinculado ou tipo de documento e localização da execução.
+
+![image](https://github.com/user-attachments/assets/ac702a1f-69ac-406a-9983-09e106cb04a2)
+
+* Ao clicar no menu estoque o sistema pede pelo menos um filtro (empresa), em seguida clicar em consultar, o sistema abrirá um mapa de entradas e saídas.
+* No GRID o usuário verá a primeira coluna “código” que é o código da requisição, clicando em cima o sistema te redireciona para o formulário de saída de material, onde o usuário só poderá verificar os dados.
+* No GRID o usuário verá as colunas "eestoque minimo" e “estoque empresa” onde verá o estoque atual dos materiais no almoxarifado.
+* No GRID o usuário verá as colunas “qtde nota entrada” e “qtde nota saída”, se clicar em cima dos números de entradas ou saídas o sistema irá redirecionar o usuário para os relatórios de entradas ou saídas de materiais. 
+
+## Relatório material por equipe
+
+![image](https://github.com/user-attachments/assets/517f7162-a93d-44a0-86ec-428a95af01f6)
+
+Neste relatório é possivel ver todas as saidas de materiais por equipe e periodo.
+
+## Relatório de materiais asbuilt
+
+![image](https://github.com/user-attachments/assets/543f90ee-7d21-43f8-a7a1-ecee3b7ebfed)
+
+Neste relatório é possivel visualizar todos os materiais utilizados nos projetos/ordem e compara asbuilt com requisisão de materiais finalizados.
+
+## Transferencia de materiais
+
+![image](https://github.com/user-attachments/assets/174a0152-1074-4bdb-a5a0-807928eef850)
+
+É possivel transferir materiais de um centro de custo para outro nessa funcionalidade, funciona da seguinte forma:
+
+* Código: automatico gerado pelo sistema
+* Empresa saida: selecionar o centro de custo que vai sair os materiais.
+* Empresa entrada: selecionar o centro de custo que vai receber os materiais.
+* Data de criação: aumomatico
+* Tipo movimentação: selecione um dos tipos (material eletrico, EPC, EPI, ferramentas ou  utilização empresa)
+* Status: automatico
+* Observação: campo facultativo caso seja necessario relatar alguma coisa.
+* Novo produto: informe o código do material ou descrição (nº serie, CT, unidade e estoque atual são automaticos), informe a quantidade e clica em adicionar, repita esse processo para todos os materaias e clique em salvar.
+
+
+
+
+
 
 
 
