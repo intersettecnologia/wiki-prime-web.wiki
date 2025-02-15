@@ -332,7 +332,7 @@ Almoxarifado/Elétrico
 * Empresa/obra/estoque: selecionar o almoxarifado onde está disponível os materiais.
 * Veículo: informar a equipe/veiculo que irá retirar os materiais do almoxarifado.
 * Usuário e data: automático.
-* Número projeto: informar o número do projeto/OSE que utilizará os materiais, os projetos devem estar cadastrados no menu construção/controle de obras/consulta.
+* Número projeto/ordem: informar o número do projeto/OSE que utilizará os materiais, os projetos devem estar cadastrados no menu construção/controle de obras/consulta.
 * Tipo obra: selecionar o tipo da obra particular ou manutenção ou construção ou máquina blindada ou emergencial ou comercial.
 * Responsável utilização: selecionar quem será o responsável pela retirada dos materiais no almoxarifado.
 * Status: automático.
@@ -356,7 +356,39 @@ Almoxarifado/Elétrico
 * Finalizado: somente ficará habilitado após ser separado e atendido a requisição, total ou parcial, somente o pessoal com permissão de almoxarifado poderá finalizar uma requisição.
 * Cancelar: só pode cancelar uma requisição se não estiver finalizada e somente o responsável do almoxarifado, caso esteja no status de elaborado somente o usuário que gerou poderá cancelar.
 * Imprimir: após atendida a requisição deverá ser impresso uma via do documento para assinatura dos responsáveis pela entrega e da utilização dos materiais;
-* Relatório: mostra o mapa de movimentações de saídas.
+
+Almoxarifado/eletrico/almoxarifado
+
+![image](https://github.com/user-attachments/assets/9aca98e5-c2b7-46e9-98c6-4fab47e819e5)
+
+* Consultar requisições abertas (requisição que o usuário elaborou e alterou o status para aberto), todas aparecerão nessa tela.
+* O responsável pelo almoxarifado deverá clicar em   para abrir a requisição para analise e atendimento se for o caso, ou clicar em   para imprimir a requisição para assinatura dos responsáveis pela utilização.
+
+![image](https://github.com/user-attachments/assets/d2dc089a-b3a5-47bf-ad5e-b0a42c5cccd7)
+
+* O responsável pelo almoxarifado deve abrir a requisição e realizar os devidos tratamentos e separar os materiais. 
+* Os materiais requisitados aparecerão no GRID, na coluna “solicitado” o responsável pelo almoxarifado vai confirmar as quantidades ou não, pode zerar as quantidades ou cancelar toda a requisição.
+* Em caso de confirmação das quantidades solicitadas, clicar em “salvar” e depois em “separado”.
+
+![image](https://github.com/user-attachments/assets/8ff33582-0aa2-4262-99ca-5f384ba38522)
+
+Atendido
+
+![image](https://github.com/user-attachments/assets/220a9522-c9c2-4961-a9d0-b4c6d56edb1b)
+
+Finalizado
+
+![image](https://github.com/user-attachments/assets/8da32b74-43c6-42e7-976a-7b057f09a6b5)
+
+* Qtde serviço mobile: os materiais utilizados pelas equipes de campo são retornados para a requisição para comparar o que foi atendido com o utilizado, a deiferença deverá ser devolvida ao almoxarifado.
+* Qtde não utilizada: é a diferença entre o atendido com o utilizado no mobile, se positivo a equipe tem de devolver para o almoxarifado.
+* Retorno ao estoque: a qtede não utilizada é devolvida para o estoque ao clicar em finalizar a requisição.
+
+
+
+
+
+
 
 
 
