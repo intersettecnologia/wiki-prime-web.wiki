@@ -4,8 +4,11 @@
 
 Todos os documentos legais inseridos neste menu são enviados para o App Mobile e podem ser visualizados on ou offline pelas equipes de campo caso tenha alguma fiscalização dos orgãos reguladores.
 
+
 **Meio Ambiente** e **SGI**
+
 Todas as regras e funcionalidades abaixo, são aplicados para o menu **Meio Ambiente** e **SGI**.
+
 
 
 ![image](https://github.com/user-attachments/assets/e7c58b24-6006-4ac7-8e8a-cea018c9d3ff)
