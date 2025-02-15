@@ -16,12 +16,30 @@ Todas as telas do menu de cadastro devem ser preenchidas com os dados solicitado
 ![image](https://github.com/user-attachments/assets/4fde9842-8271-4293-a62c-11cbcfd44d83)
 
 Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
 
 ## Cadastro/Filial
 
 ![image](https://github.com/user-attachments/assets/5a44b16d-c3b0-44f5-a33b-a7845edf48e0)
 
 Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+## Cadastro/fornecedores
+
+![image](https://github.com/user-attachments/assets/eb5e6e77-df80-4b50-8ebc-a26a0acb3cee)
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+## Cadastro/Funcionários
+
+![image](https://github.com/user-attachments/assets/02fc1ec3-c189-4ce4-9fbd-5a40ac987c2c)
+
+Informar todos os dados da tela e observar onde tiver * são campos obrigatórios, os demais são facultativos, clicar em salvar.
+Em todos os menus possuem a opção de consultar os dados já cadastrados, basta clicar e selecionar um dos filtros disponiveis.
+
+
 
 
 
