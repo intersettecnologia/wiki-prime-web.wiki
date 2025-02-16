@@ -507,6 +507,50 @@ aparecerá a tela acima com o resultado da comparação da qtd concessionária v
 * Positivo: quantidade empresa está maior que a quantida e concessionária.
 * Exportar excel: o resultado pode ser exportado para o excel para as devidas tratativas.
 
+## Menu contrução
+
+![image](https://github.com/user-attachments/assets/05b5b209-02ed-49ca-a7e8-97e6d81983cb)
+
+Construção/controle de obras
+
+![image](https://github.com/user-attachments/assets/a6755dd6-7368-4af3-9680-4f4b4793112b)
+
+* Código: automático pelo sistema
+* Empresa: selecione a parceira contratada (esta deve estar cadastrada no sistema)
+* Cliente: selecione a contratante para quual o serviço será prestado (esta deve estar cadastrada no sistema)
+* Data cadastro: automatica pelo sistema
+* Funcionario: automatico pelo sistema (usuário logado)
+* Contrato: selecione o contrato (esta deve estar cadastrada no sistema)
+* Tipo contrato: automatico, busca do contrato informado anteriormente
+* Status: automatico, se altera de acordo com as etapas do projeto
+* Tipo obra: selecionar um dos tipos disponíveis (comercial, construção, emergencia COI, esgotamento, estrutural, manutenção, medição blindada, particular, poço grande, regulador de tensão, regulares, regularização de gambiarras, robustecimento, trifaseamento ou universalização).
+* Ativo: deixar marcado para o projeto aparecer no sistema, caso desmarque o projeto não será visualizado por nenhum uruário, porem continuará no banco de dados.
+* Projeto: informar o numero do projeto/obra (Proj+ ou OSE).
+* Ordem ODI: informe o numero da ordem ODI - investimento (ordem oriunda do SAP), utilizada para instalçaão de materiais que define UC - unidadde de cadastro de acordo com o MCPSE e MCSE da Aneel. 
+* Ordem ODD: informe o numero da ordem ODD - ordem de desativação (ordem oriunda do SAP), utilizada para retirada de materiais que define UC - unidadde de cadastro de acordo com o MCPSE e MCSE da Aneel.
+* Ordem ODS: caso exista informar
+* Cidade: informar a cidade onde será executado o projeto (esta deve estar cadastrada no sistema).
+* Fator territótio: busca do cadastro da cidade, automatico.
+* Bairro: informar o bairro da cidade onde será executado o projeto (esta deve estar cadastrada no sistema)
+* Prioridade: informar a prioridade, elas podem ser ( P0-urgente, P1-muito alto, P2-alto, P3-moderada, P4- baixo ou P5-muito baixo).
+* Título: informe o tutulo da obra/projeto, estes podem ser (extensão de rede média tensão MT, extensão de rede baixa tensão BT, deslocamento de rede ou poste, complementação de rede, melhoria de rede, doação de materiais e serviços, iluminação, manutenção de emergencia, manutenção preventiva RDU/RDR, ordem de desativação ODD, ordem de manutenção ODM (despesa), ordem de serviço ODS, subestação em tensão ate 34,5 kV, transferencia de materiais e serviços, serviços comerciais medidores, serviços comercias cabos, elaboração de projeto, aprovação de projeto do grupo A e empreendimentos de muiltiplas UCs).
+* Endereço: digite o endereço da obra/serviço.
+* Setor solicitante: informe o setor/departamento responsável pela obra/projeto.
+* Coordenador: informe o coordenador da obra/projeto (esta deve estar cadastrada no sistema).
+* Fiscal: informe o fiscal responsável da obra/projeto (esta deve estar cadastrada no sistema).
+* Supervisor: informe o supervisor responsavel da obra/projeto (esta deve estar cadastrada no sistema). 
+* Interessado: informe o interessado pela obra/projeto.
+* Clicar na ABA controle obra: informar o controle obra, pode ser (viável, inviável, etc... ou o numero da ETR caso exista).
+* Data recebimento: informe a data que o projeto foi recebeido para analise de viabilidade técniva.
+* Data vencimento: informar qual o prazo para executar a obra/projeto.
+* Observação: campo facultativo, caso haja alguma informação relevante sobre o obra/projeto.
+* Clicar no + para inserir a informação na grid, o sistema vai contar os dias a vencer a execução do projeto.
+* Clicar no botão salvar.
+
+![image](https://github.com/user-attachments/assets/7eeaca91-5a7c-4338-8990-7d7018fef80e)
+
+
+
 
 
 
