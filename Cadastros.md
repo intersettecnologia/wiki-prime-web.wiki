@@ -567,6 +567,21 @@ Nessa aba é possível movimentar o projeto para que depois possamos medir o tem
 * Cancelado: o projeto pode ser cancelado caso tenha viabilidade para execução.
 * Acesso impedido: projeto não pode ser executado por possuir algum impedimento técnico, ambiental ou juridico.
 * Aguardando material: não possui material no estoque e tem de esperar chegar.
+* Clicar em + para inserir cada etapa do status, pode ser inserido observação caso necessário.
+
+
+ABA orçamento:
+
+![image](https://github.com/user-attachments/assets/79be33de-4af4-4c60-81af-d89edc5cd634)
+
+Nesta aba é possível realizar o orçamento da obra/projeto utilizando importação de planilhas, xml ou integração com outros sistemas, vejamos a seguir.
+
+Upload orçamento
+
+* Upload do xml OSE do G2M MAN: (sistema que utiliza PTP para manutenções preventivas), este sistema gega xml e envia para as parceiras para execução de manutenções preventivas na rede elétrica, este xml pode ser importado para o prime erp e separando materiais de serviços ODI e ODD caso exista.
+* 
+
+
 
 
 
