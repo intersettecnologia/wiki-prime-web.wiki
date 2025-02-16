@@ -549,6 +549,30 @@ Construção/controle de obras
 
 ![image](https://github.com/user-attachments/assets/7eeaca91-5a7c-4338-8990-7d7018fef80e)
 
+ABA status:
+
+![image](https://github.com/user-attachments/assets/0496d650-6ad9-45a1-a5b9-76413d0c1ea2)
+
+Nessa aba é possível movimentar o projeto para que depois possamos medir o tempo de execução da obra/projeto atraves de BIs, os status são:
+
+* Planejamento: obra recebida da concessionária para visita de pre execução para ver a viabilidadde da obra. 
+* Viabilizado: obra visitada e viabilizada para execução, preparar a programação.
+* Em execução: projeto visilizado e pronto para fazer as programações de execução.
+* Executado: projeto programado e executado totalmente.
+* Pendente de asbuilt: executado em campo, porem não asbuiltada pelo supervisor no sistema Proj+ ou CAD.
+* Pedente de consumo material: obra executada, porem a concessionária não fez as requisições para consimir os materiais nas ordens.
+* Consumo realizado: as requisições foram feitas e os materiais foram consumidos nas ordens.
+* Acertado: obra/projeto foi acertado com a concessionaria/parceira e pode seguir para faturamento.
+* Encerrado: projeto acertado os materiais e serviços, pode ser encerrado.
+* Cancelado: o projeto pode ser cancelado caso tenha viabilidade para execução.
+* Acesso impedido: projeto não pode ser executado por possuir algum impedimento técnico, ambiental ou juridico.
+* Aguardando material: não possui material no estoque e tem de esperar chegar.
+
+
+
+
+
+
 
 
 
