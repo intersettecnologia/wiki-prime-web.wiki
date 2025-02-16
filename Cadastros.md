@@ -443,6 +443,10 @@ tela de consulta transferencias e status de cada etapa.
 * Finalizado: o centro de custo de origem confere todas os itens e quantidades recebidas pelo centro de destino e finaliza, caso tenha quantidade ou material não recebido pela rigem, o mesmo abre uma auditoria para apurar o odorrido no transporte desses materiais.
 * Cancelado: uma transferencia pode ser cancelada se estiver no status de solicitação.
 
+## Almoxarifado/Inventario
+
+![image](https://github.com/user-attachments/assets/b0807a8d-6d3c-45ce-9e59-7343a5fb176b)
+
 
 
 
