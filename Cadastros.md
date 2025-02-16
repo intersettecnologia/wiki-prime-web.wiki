@@ -485,6 +485,12 @@ Tela de consulta inventários em todos os status, são eles: elaboração, abert
 * Status: os status são automaticos de acordo com cada etapa alterada.
 * Anexos: os usuário podem inserir anexos relativos ao inventario realizado para o centro.
 
+## Estoque SAP
+
+![image](https://github.com/user-attachments/assets/dcfc9258-2dc3-4067-876e-1cd9e247aaa6)
+
+Neste menu o usuário pode importar uma planilha em excel extraida do SAP, transação MB52 e comparar o estoque da parceira com o da concessionária em tempo real, desta forma pode fazer o inventario com mais acertividade.
+
 
 
 
