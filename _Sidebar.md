@@ -64,9 +64,9 @@
   * [Estoque](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Materiais)
 * [Elétrico](https://github.com/intersettecnologia/wiki-prime-web/wiki/Almoxarifado-El%C3%A9trico)
   * [Estoque](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Materiais)
-* Transferência
-* Inventário
-* Estoque SAP
+* [Transferência](https://github.com/intersettecnologia/wiki-prime-web/wiki/Transferencia-Materiais)
+* [Inventário](https://github.com/intersettecnologia/wiki-prime-web/wiki/Inventario)
+* [Estoque SAP](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-SAP)
 
 ## [Manutenção](https://github.com/intersettecnologia/wiki-prime-web/wiki/Manuten%C3%A7%C3%A3o-Preventiva-e-Corretiva)
 * Acompanhar Serviço
