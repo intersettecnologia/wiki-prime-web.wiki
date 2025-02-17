@@ -582,9 +582,21 @@ Upload orçamento
 * Upload xls Excel do G2M Proj+: (sistema utilizado para elaboração de projetos elétricos de investimento na tensão ate 34,5 kV), depois de elabora o projeto desenho é possível exportar planilha execel para importar no prime. O sistema está pronto para ser integrado ao Proj+ para ganhar mais agilidade ao processo.
 * Upload xml do BD G2M Proj+: (sistema utilizado para elaboração de projetos elétricos de investimento na tensão ate 34,5 kV), depois de elaborado o projeto desenho é possível buscar o xml da pasta do projeto e importar para o prime. O sistema está pronto para ser integrado ao Proj+ para ganhar mais agilidade ao processo. 
 
+Tela de busca no Windows do xml do projeto
+
 ![image](https://github.com/user-attachments/assets/28ef0d16-00c5-4d22-90ed-3a970e067483)
 
-## Sistema PROJ+ Offline
+Tela do prime/orçamento de UPs depois de importado o xml
+
+![image](https://github.com/user-attachments/assets/93f06e76-c906-44c0-91fa-cc7f72f2c9b7)
+
+Tela do prime/materiais orçados depois de importado o xml
+![image](https://github.com/user-attachments/assets/cac41750-3dee-4f8f-ad23-ca710190e495)
+
+Tela do prime/serviços orçados depois de importado o xml
+![image](https://github.com/user-attachments/assets/14be3ac8-c346-4f5b-a136-5ad1c5c388a2)
+
+Sistema PROJ+ Offline
 
 ![image](https://github.com/user-attachments/assets/27d3f3f3-cd3e-49e5-956e-880c1b141390)
 
