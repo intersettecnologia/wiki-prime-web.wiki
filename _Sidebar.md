@@ -10,17 +10,17 @@
 *  Produtos
 *  [Veículo](https://github.com/intersettecnologia/wiki-prime-web/wiki/Veiculo)
 *  [Usuários](https://github.com/intersettecnologia/wiki-prime-web/wiki/Usu%C3%A1rio)
-*  Serviço
-*  Unidade Projeto
-*  Contrato Serviço
+*  [Serviço](https://github.com/intersettecnologia/wiki-prime-web/wiki/Servi%C3%A7o)
+*  [Unidade Projeto](https://github.com/intersettecnologia/wiki-prime-web/wiki/up)
+*  [Contrato Serviço](https://github.com/intersettecnologia/wiki-prime-web/wiki/Contrato-Servico)
 *  Cargo
 *  Cabeçalho ISO
 *  Departamento
 *  Tipo Treinamento
 *  Documento
-*  Tipo Turma
-*  Equipe
-*  Cidade
+*  [Tipo Turma](https://github.com/intersettecnologia/wiki-prime-web/wiki/Tipo-Turma)
+*  [Equipe](https://github.com/intersettecnologia/wiki-prime-web/wiki/Equipe)
+*  [Cidade](https://github.com/intersettecnologia/wiki-prime-web/wiki/Cidade)
 *  Bairro
 *  Notificação
 
