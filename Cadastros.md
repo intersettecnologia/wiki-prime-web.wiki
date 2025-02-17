@@ -760,11 +760,11 @@ Pode ser utilizado os filtros abaixo para localizar um projeto, equipe ou veicul
 
 ![image](https://github.com/user-attachments/assets/7c43b8e4-12ac-49ca-933f-bfc726c869ab)
 
-Movimentação de estoque por projeto
-
 ![image](https://github.com/user-attachments/assets/a09d1a72-30cc-4b17-abf4-0f402cbb2ae0)
 
 Estoque Movimentação (acompanhe as movimentações de entradas e saidas de materiais por obra/projeto/ordem, deste for é possível comparar com o asbuilt realizado no Proj+).
+
+![image](https://github.com/user-attachments/assets/910ccdd1-b75f-4adc-918c-11ea160cad09)
 
 Gestão de Tarefas (vide menu com mais detalhes).
 
