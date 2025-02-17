@@ -750,7 +750,23 @@ Cada cor no calendario representa um status, desta forma o usuário sabe de form
 
 * Botão exportar: o sistema exporta para o Excel todas as informações das programações, atualemente as parceiras pega essas informações e alimentam a planilha no sharepoint da concessionaria.
 
+Relatório de programação de obras
 
+![image](https://github.com/user-attachments/assets/5f27fc00-e58c-4705-884c-86a05bef9dfe)
+
+Relatório Programação neste relatório é possivel verificar todas as programações por dia e equipe para que o gestor posso abservar se existe programação para todas as equipes ou não. Este controle é de extrema importancia visando a produtividade das equipes no mes corrente e subsequentes.
+
+Pode ser utilizado os filtros abaixo para localizar um projeto, equipe ou veiculo de forma rapida e objetiva.
+
+![image](https://github.com/user-attachments/assets/7c43b8e4-12ac-49ca-933f-bfc726c869ab)
+
+Movimentação de estoque por projeto
+
+![image](https://github.com/user-attachments/assets/a09d1a72-30cc-4b17-abf4-0f402cbb2ae0)
+
+Estoque Movimentação (acompanhe as movimentações de entradas e saidas de materiais por obra/projeto/ordem, deste for é possível comparar com o asbuilt realizado no Proj+).
+
+Gestão de Tarefas (vide menu com mais detalhes).
 
 
 
