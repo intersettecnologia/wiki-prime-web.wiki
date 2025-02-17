@@ -768,7 +768,149 @@ Estoque Movimentação (acompanhe as movimentações de entradas e saidas de mat
 
 Gestão de Tarefas (vide menu com mais detalhes).
 
+## Segurança/SESMT
 
+![image](https://github.com/user-attachments/assets/4daa919b-6e9e-4e15-9f4c-48b87779cf41)
+
+Formulários SESMT
+
+* Acessar o menu SEGURANÇA/INSPEÇÃO DE SEGURANÇA/PERGUNTAS/CRIAR OU CONSULTAR
+* Acessar o menu SEGURANÇA/INSPEÇÃO DE SEGURANÇA/GRUPO PERGUNTAS/CRIAR OU CONSULTAR
+
+Ddentro deste formulário é possivel cadastrar **checklist de qualquer natureza**, **APR - Analise preliminar de risco de qualquer natureza**, **inspeção de segurança de qualquer natureza** e **britz de segurança de qualquer natureza**. Após cadastrados os formularios são enviados ao App mobile para serem respondidos pelas equipes/supevisores/tecnicos de segurança. 
+Uma vez respondidos, os mesmos retornam para o web para tratamento. Estes formularios podem ser respondidos mesmo o mobile estando offline, quando pegar sinal de internet o mesmo envia as informações automaticamente para o web.
+
+![image](https://github.com/user-attachments/assets/c14ad99c-8473-4eee-bf43-a28b7a353a77)
+
+Criar um APR, ou checklist ou inspeção de segurança ou blitz de segurança
+
+![image](https://github.com/user-attachments/assets/f18a72d0-abdb-4a12-b39f-44b9d62645ff)
+
+* Código: O sistema gera de forma automática
+* Tipo formulário: Deve ser selecionado os tipos disponíveis no comobox pré-definido pelo sistema (caso possua novos tipos devem ser adicionados a lista). Os tipos disponíveis são:
+        1. APR – Almoxarifado
+        2. APR – Serviços corte religa (inclui moto)
+	3. APR – Serviços comerciais
+	4. APR – Serviços de poda e faixa
+	5. APR – Serviços emergenciais
+	6. APR – Serviços linha viva
+	7. APR – Serviços linha morta
+	8. APR – Serviços LT desenergizada
+	9. APR – Serviços LT energizada
+	10. APR – Serviços subestação desenergizada
+	11. APR – Serviços subestação energizada
+	12. Inspeção de segurança blitz almoxarifado
+	13. Inspeção de segurança blitz de campo
+	14. Inspeção de segurança blitz motocicleta
+	15. Inspeção de segurança blitz veicular
+	16. Inspeção de segurança atividade de poda
+	17. Inspeção de segurança cesto aéreo
+	18. Inspeção de segurança EPC
+	19. Inspeção de segurança EPI
+	20. Inspeção de segurança escadas/matérias/ferramentas
+	21. Inspeção de segurança guindauto
+	22. Inspeção de segurança motocicleta
+	23. Inspeção de segurança veicular
+* Título: Informar um título que aparecerá no mobile, exemplo “Serviços Corte Religa”
+* Ativo: Somente os formulários marcados como ativos aparecerão no mobile, caso seja preenchido errado o mesmo pode ser inativado para não aparecer no mobile.
+* Descrição: (Opcional) Esta descrição é um texto que mostra o que vai ter dentro deste conjunto de dados, esta descrição será diferente no caso da mensagem, conforme mostra abaixo. Aparecerá no mobile abaixo título do APR.
+* Descrição Informativa: caso ativo a descrição se for preenchida ela irá aparecer com um ícone de informativo ( i ) ao lado do título e ao passar o dedo sobre o ( i ) ele irá ser informado como se fosse uma dica sobre o título (aparecerá a descrição do título) ao invés de ser visível por padrão abaixo do título. Utilizar isso evita do formulário ficar muito extenso e dependendo da descrição os funcionários pode já saber do que se trata a descrição. 
+Obs.: No tipo de mensagem não é utilizado esta descrição informativa. 
+* Modelo da pergunta: pode ser “Lista, Data/assinatura ou Mensagem” e funcionam da forma a seguir:
+
+![image](https://github.com/user-attachments/assets/42309f52-6be2-4a3c-8729-153e99ac3d54)
+
+Mensagem ao usúario do mobile
+
+![image](https://github.com/user-attachments/assets/3b0acb17-dba6-463f-8a9d-7fe332a1fd26)
+
+* Nome do botão: Pode dar o nome que seja melhor entendido pelo usurário mobile (Ciente, entendido, de acordo, etc...).
+* Clicar no botão salvar
+
+![image](https://github.com/user-attachments/assets/bf2715a5-c3c5-436c-92a2-35f02918c5bb)
+
+![image](https://github.com/user-attachments/assets/184b4c40-7d05-4cbe-a3b0-48b293c11cc2)
+
+Lista/na lista
+
+* apenas uma alternativa verdadeira: essa opção serve para os casos em que o usuário no mobile poderá marcar somente uma resposta correta na lista.
+* Pelo menos uma alternativa verdadeira: essa opção serve para os casos em que o usuário do mobile poderá pelo menos verdadeira na lista ou qtantas ele precisar.
+* Todas as alternativas respondendo sim ou não: deve possuir uma lista e todas as perguntas serão com resposta de sim ou não, todas devem ser respondidas com sim ou não de forma obrigatória.
+* Todas as alternativas respondendo sim ou não ou não se aplica: deve possuir uma lista e todas as perguntas serão com resposta de sim ou não ou não se aplica, todas devem ser respondidas com sim ou não ou não se aplica de forma obrigatória. 
+
+Grupo: o grupo é para agrupar mais de 1 item nas perguntas (exemplo na imagem abaixo para inspeção e blitz de segurança), isso é útil quando determinados tipos de pergunta for de um conjunto de perguntas.
+
+* Título: (obrigatório) colocar a informação que aparecerá para o usuário no mobile, exemplo: “Colaboradores trabalhando sem OS” ou “Aterramento”.
+* Destacar título: Serve para destacar o título da pergunta caso essa seja uma pergunta crítica e merece ser destacada para o usuário do mobile.
+* Invalidar execução: (somente formulário do tipo APR) caso essa alternativa seja marcada, o mobile não permitirá selecionar os serviços executados, o mobile enviará para a web os dados do turno, e o cabeçalho dos serviços emergencial/comercial com o APR sem serviço executado. Exemplo: Se houver direito de recusa na resposta do APR e o usuário não executar o serviço. Deverá ser marcado somente com o título “Direito de Recusa”.
+* Descrição: (Opcional) essa descrição é um texto que mostra o que vai ter dentro deste conjunto de dados, esta descrição será diferente no caso da mensagem, conforme mostra abaixo. Aparecerá no mobile abaixo do título do APR.
+* Descrição Informativa - Caso ativo a descrição se for preenchida ela irá aparecer com um ícone de informativo ( i ) ao lado do título e ao passar o dedo sobre o ( i ) ele irá ser informado como se fosse uma dica sobre o título (aparecerá a descrição do título) ao invés de ser visível por padrão abaixo do título. Utilizar isso evita de o formulário ficar muito extenso e dependendo da descrição os funcionários pode já saber do que se trata a descrição. Obs.: No tipo de mensagem não é utilizado esta descrição informativa. 
+* Caso o campo selecionado for a opção: Caso o usuário queira que apareça no mobile as respostas como “Sim, Não ou N/A” (utilizado muito em inspeções e blitz) o mesmo pode clicar em manter preenchido e em seguida no + no canto direito da tela abrirá a tela abaixo.
+* na aba Sim ou não ou não se aplica:  
+1. Responder: “Nada – se o usuário no mobile responder "sim" não aparecerá nenhum campo para digitar uma resposta”.
+2. Responder: “Número – se o usuário no mobile responder "sim" aparecerá um campo para digitar uma resposta só com **numeros**”.
+3. Responder: "texto - se o usuário no mobile responder "sim" aparecerá um campo para digitar uma resposta com **texto **alfanumerico”.
+4. Nome do campo: digite o que espera receber do usuário na resposta do mobile, exemplo “Digite um número!” ou se a pergunta for aterramento e querem saber quantos aterramentos possuem na equipe digite “Informe a quantidade”, o usuário do mobile só poderá digitar números.
+5. Alternativa correta?: se a resposta for sim, conforme, correto, etc... marcar essa opção.
+6. Contém foto?: Se marcado essa opção o sistema exigirá foto na resposta (neste caso resposta sim) e solicitará o preenchimento de mais dois campos opcionais. Se desmarcado o sistema não exigirá foto do usuário do mobile na resposta (neste caso SIM), não aparecerá nenhuma outra opção para ser marcada.
+7. Foto obrigatória?: Se marcado essa opção o usuário do mobile será obrigado a tirar uma foto para essa resposta (neste caso SIM). Se desmarcado o usuário do mobile tira foto de forma opcional para essa resposta (neste caso SIM). 
+8. Foto contém observação? Se marcado essa opção o usuário do mobile será obrigado a escrever uma observação sobre a foto para essa resposta (neste caso SIM). Se desmarcado o usuário do mobile escreve uma observação sobre a foto de forma opcional para essa resposta (neste caso SIM). 
+
+![image](https://github.com/user-attachments/assets/51e497bc-2fe4-4d77-bdb2-391df97b6934)
+
+* Botão adicionar: Após preencher os dados do formulário, clicar em “Adicionar”, as informações aparecerão no GRID. Repetir o processo para todas as perguntas do formulário ate finalizar todo o APR.
+
+![image](https://github.com/user-attachments/assets/a1f967b7-69a7-4900-a5f0-abb66a727b53)
+
+
+
+Treinamento
+(Neste menu pode ser cadastrados todos os treinamentos realizados por todas os funcionarios da empresa, pode ser inserido as evidencias, tais como lista de presença e certificados. Estes documentos podem ser enviados para o App mobile caso seja necessário.
+
+## DDSMQ
+O DDS (Diálogo Diário de Segurança, Meio Ambiente e Qualidade) é uma prática adotada nas empresas para reforçar a cultura de segurança no trabalho. Consiste em breves reuniões diárias antes do início das atividades, onde são discutidos temas como prevenção de acidentes, boas práticas, uso correto de EPIs e procedimentos de segurança.
+
+Seu principal objetivo é conscientizar os colaboradores sobre riscos no ambiente de trabalho, reduzindo incidentes e promovendo um ambiente mais seguro e produtivo.
+
+Apos preenchido é enviado ao App mobile para alcançar as equipes que estão longe da base, para isso possui regras para que os funcionários realmente assintam todo o conteudo, tais como: é obrigatório assistir a videos, ler documentos e ao final precisa responder a um quetionário sobre o tema abordado. Após realizado o DDS o mobile envia as informações para o web, onde é realizado o tratamento e calculado a taxa de contato (alcanse de funcionarios e equipe)).
+
+![image](https://github.com/user-attachments/assets/dd74ccaa-0159-4f2d-a4aa-776fa85611f1)
+
+## Registro Acidente
+O registro de acidentes e incidentes em uma empresa serve para identificar, analisar e prevenir riscos no ambiente de trabalho. Ele permite a investigação das causas, ajuda a implementar medidas corretivas e melhora a segurança dos colaboradores. Além disso, é essencial para cumprir normas regulamentadoras e evitar futuras ocorrências). Deste cadastro é possível montar BIs para acompanhamento e encaminhar aos orgãos reguladores e a concessionária.
+
+## Gestão Documentos
+Neste menu é possível inserir documentos relativos segurança do trabalho, é um GED - Gerenciador de documentos.
+
+## Documentos SSO 
+O SSO (Saúde e Segurança Ocupacional) em uma empresa tem o objetivo de proteger a integridade física e mental dos trabalhadores, garantindo um ambiente de trabalho seguro. Ele previne acidentes, reduz riscos, melhora a qualidade de vida dos colaboradores e assegura o cumprimento das normas de segurança e regulamentações trabalhistas.
+
+Tipos de Registros para Controle do SSO:
+
+* Registro de Acidentes e Incidentes – Para análise e prevenção de riscos.
+* Fichas de EPI (Equipamentos de Proteção Individual) – Controle da entrega e uso adequado, que podem ser enviadas ao App mobile para as devidas inspeções.
+* Treinamentos e DDS (Diálogo Diário de Segurança) – Registro de capacitações e orientações.
+* Relatórios de Inspeção de Segurança – Monitoramento do ambiente de trabalho.
+* Atestados de Saúde Ocupacional (ASO) – Controle de exames admissionais, periódicos e demissionais.
+* Permissão de Trabalho (PT) – Registros para atividades de risco, como trabalho em altura ou espaço confinado.
+* Registro de laudos de EPI/EPC - após cadastrados esses laudos sáo encaminhados para o App mobile para caso exista alguma blitz seja possível mostrar que os laudos estão de acordo.
+
+![image](https://github.com/user-attachments/assets/dcc65ddb-917a-4858-b722-878a7ab5beed)
+
+## Check List
+O checklist nas empresas serve para padronizar processos, garantir conformidade com normas, prevenir falhas e aumentar a eficiência operacional.
+
+Onde se aplica:
+
+* Segurança do Trabalho – Inspeção de EPIs, EPC, veiculos, máquinas e meio ambiente.
+* Manutenção – Verificação de equipamentos e instalações.
+* Qualidade – Controle de produtos e processos produtivos.
+* Gestão de Estoque – Conferência de materiais, invetarios e suprimentos.
+* Atendimento e Serviços – Padronização de protocolos e boas práticas.
+
+Todos os checklists após elaborados são enviados ao App mobile para que as equipes respondam com evidencias de fotos e assinaturas e depois é devolvidos para o web para gestão e controle das areas responsaveis.
+
+![image](https://github.com/user-attachments/assets/0156e0ac-72cb-4c02-b164-96c816771190)
 
 
 
