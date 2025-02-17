@@ -740,6 +740,19 @@ Programação obra
 * Clicar em salvar.
 * Replicar programação: caso seja necessário, a programação poderá ser replicada varias vezes com os mesmos dados, o sistema só irá gerar um no código/ID.
 
+Após salvar as programações vão para um calendanrio para acompanhamento e visualização. 
+
+![image](https://github.com/user-attachments/assets/ebbf2161-ae0f-4d86-b00d-01d2541ff832)
+
+Na tela acima existem varias forma de filtrar uma programação, essa opção ajuda os usuários a locarizarem de forma pratica e rapida.
+
+Cada cor no calendario representa um status, desta forma o usuário sabe de forma direta como estão as programações.
+
+* Botão exportar: o sistema exporta para o Excel todas as informações das programações, atualemente as parceiras pega essas informações e alimentam a planilha no sharepoint da concessionaria.
+
+
+
+
 
 
 
