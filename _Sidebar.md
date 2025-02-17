@@ -59,9 +59,11 @@
 * Notas Técnicas
 
 ## [Almoxarifado](https://github.com/intersettecnologia/wiki-prime-web/wiki/Almoxarifado)
-* Entrada Material
-* SESMT
-* Elétrico
+* [Entrada Material](https://github.com/intersettecnologia/wiki-prime-web/wiki/Entrada-Materiais)
+* [SESMT](https://github.com/intersettecnologia/wiki-prime-web/wiki/Almoxarifado-SESMT)
+  * [Estoque](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Materiais)
+* [Elétrico](https://github.com/intersettecnologia/wiki-prime-web/wiki/Almoxarifado-El%C3%A9trico)
+  * [Estoque](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Materiais)
 * Transferência
 * Inventário
 * Estoque SAP
