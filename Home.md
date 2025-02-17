@@ -1,4 +1,4 @@
-Sistema de Gestão Empresarial – PRIME ERP
+**Sistema de Gestão Empresarial** – PRIMEERP
 
 O PrimeErp faz parte de uma solução que contempla a utilização de dois sistemas principais, um sistema web e um sistema mobile.
 Ambos são utilizados para auxiliar de forma prática e direta na gestão de empresas de engenharia elétrica, com foco na construção e manutenção de redes elétricas, tanto de alta quanto de baixa tensão.
