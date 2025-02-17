@@ -2,12 +2,10 @@
 ## [Login](https://github.com/intersettecnologia/wiki-prime-web/wiki/Acessando-o-sistema)
 ## [Cadastro](https://github.com/intersettecnologia/wiki-prime-web/wiki/Cadastro)
 *  [Empresa / Matriz](https://github.com/intersettecnologia/wiki-prime-web/wiki/Empresa-Matriz)
-*  Filial/Obra
-*  Fornecedor
-*  Funcionário
-*  Criar
-*  Consultar
-*  Fiscal
+*  [Filial/Obra](https://github.com/intersettecnologia/wiki-prime-web/wiki/Filial)
+*  [Fornecedor](https://github.com/intersettecnologia/wiki-prime-web/wiki/Fornecedores)
+*  [Funcionário](https://github.com/intersettecnologia/wiki-prime-web/wiki/Funcion%C3%A1rio)
+*  [Fiscal](https://github.com/intersettecnologia/wiki-prime-web/wiki/Fiscal)
 *  Clientes
 *  Produtos
 *  Veículo
