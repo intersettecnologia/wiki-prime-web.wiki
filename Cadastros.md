@@ -580,7 +580,18 @@ Upload orçamento
 
 * Upload do xml OSE do G2M MAN: (sistema que utiliza PTP para manutenções preventivas), este sistema gera xml e envia para as parceiras para execução de manutenções preventivas na rede elétrica, este xml pode ser importado para o prime erp e separando materiais de serviços ODI e ODD caso exista.
 * Upload xls Excel do G2M Proj+: (sistema utilizado para elaboração de projetos elétricos de investimento na tensão ate 34,5 kV), depois de elabora o projeto desenho é possível exportar planilha execel para importar no prime. O sistema está pronto para ser integrado ao Proj+ para ganhar mais agilidade ao processo.
-* Upload xml do BD G2M Proj+: (sistema utilizado para elaboração de projetos elétricos de investimento na tensão ate 34,5 kV), depois de elabora o projeto desenho é possível buscar o xml da pasta do projeto e importar para o prime. O sistema está pronto para ser integrado ao Proj+ para ganhar mais agilidade ao processo. 
+* Upload xml do BD G2M Proj+: (sistema utilizado para elaboração de projetos elétricos de investimento na tensão ate 34,5 kV), depois de elaborado o projeto desenho é possível buscar o xml da pasta do projeto e importar para o prime. O sistema está pronto para ser integrado ao Proj+ para ganhar mais agilidade ao processo. 
+
+![image](https://github.com/user-attachments/assets/28ef0d16-00c5-4d22-90ed-3a970e067483)
+
+## Sistema PROJ+ Offline
+
+![image](https://github.com/user-attachments/assets/27d3f3f3-cd3e-49e5-956e-880c1b141390)
+
+Sistema utilizado para elaboração de projeto de rede de distribuição de enercia elétrica na tensão ate 34,5kV, deste sistema é gerado atraves de integração os orçamentos de ODI e ODD para posterior aprovação, execução, fiscalização e imobilização dos projetos/obras.
+
+
+
 
 
 
