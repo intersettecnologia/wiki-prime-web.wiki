@@ -1,5 +1,7 @@
 # Almoxarifado/Entrada de materiais
 
+![image](https://github.com/user-attachments/assets/6604c29b-e526-4b0f-8ba0-e87bfd5aedbf)
+
 ![image](https://github.com/user-attachments/assets/49b535da-2736-40dd-a98f-37a30962a773)
 
 * Código: gerado automaticamente pelo sistema.
