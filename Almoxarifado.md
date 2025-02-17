@@ -12,7 +12,7 @@
 
 **Almoxarifado** (possibilita o atebndimento das requisição nos status de: aberto, separado, atendido, finalizado e cancelado)
 
-**Estoque de EPI/EPC **(mapa de entradas, saídas e saldo no estoque)
+**Estoque de EPI/EPC** (mapa de entradas, saídas e saldo no estoque)
 
 **Elétrico (saída de materiais elétricos)**
 
