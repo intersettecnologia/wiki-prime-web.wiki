@@ -15,7 +15,7 @@
 ## Gestão de Segurança
 ![image](https://github.com/user-attachments/assets/6b26174d-d62e-4a8a-9de5-4368b0ba03f5)
 
-* **Controle de Serviços**
+## Controle de Serviços
     1. Gestão de serviços
 ![image](https://github.com/user-attachments/assets/8993d291-8230-4104-9a5b-5d0c486e1f4e)
     2. Gestão de produção
