@@ -1,4 +1,4 @@
-### [Cadastro](https://github.com/intersettecnologia/wiki-prime-web/wiki/Cadastros)
+### [Manual do Usuário do Sistema](https://github.com/intersettecnologia/wiki-prime-web/wiki/Cadastros)
 *  Empresa / Matriz
 *  Filial/Obra
 *  Fornecedor
