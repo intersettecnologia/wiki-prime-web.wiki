@@ -647,6 +647,14 @@ Neste aba pode ser inseridas observações relativas a obra/projeto.
 
 Após finalizar todos o processo da obra/projeto, tais como: asbuilt, acerto de materiais, faturamento e atualização da base geografica GIS, o mesmo deverá ter seu status alterado para encerrado, desta forma todos os dados do projeto ficarão somente para leitura, não podendo mais fazer nenhuma edição. Somente o Adm do sistema poderá retorno o status de encerrado para executado caso seja necessário, o sistema vai gravar uma autidoria para mostrar quais alterações foram feitas, tendo em vista que a base geografica já foi atualizada.
 
+Botões do sistema
+
+![image](https://github.com/user-attachments/assets/7fb478b8-2556-47ce-82e2-1748ba1ddb8a)
+
+* Salvar: qualquer inserção ou alteração que algum dado deve ser salvo neste botão.
+* Diponibilizado mobile: envia o projeto para o vistoriador pré execução para registrar a viabilidade de execução do projeto (enviar para o supervisor cadastrado na obra/projeto).
+* Consultar: realizar consultas de projetos no sistema, existem varios filtros que podem ser selecionados antes da consulta.
+* Novo: cadastrar novos projetos no sistema.
 
 
 
