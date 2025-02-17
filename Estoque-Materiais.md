@@ -1,4 +1,5 @@
 # Estoque Materiais (SESMT/Elétrico)
+![image](https://github.com/user-attachments/assets/3c2cb2ea-6f72-48ad-bcdc-ad710666aac2)
 
 
 ![image](https://github.com/user-attachments/assets/ac702a1f-69ac-406a-9983-09e106cb04a2)
