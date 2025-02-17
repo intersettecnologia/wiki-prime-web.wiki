@@ -862,6 +862,43 @@ Grupo: o grupo é para agrupar mais de 1 item nas perguntas (exemplo na imagem a
 
 ![image](https://github.com/user-attachments/assets/a1f967b7-69a7-4900-a5f0-abb66a727b53)
 
+Grid com as informações após adicionadas
+
+![image](https://github.com/user-attachments/assets/8bddbe57-cb57-4c2a-96f6-190a8e4ffd9e)
+
+* O botão no canto direito da tela se acionado serve para ordenar de forma alfabética o grid na coluna “titulo”.
+* Todas as informações do grid são de acordo com a lógica preenchida no formulário para APR ou inspeção de segurança ou blitz. Na parte inferior do grid pode ser selecionado algumas lógicas para todo o formulário de APR ou inspeção de segurança ou blitz. Vejam as opções a seguir:
+* Exibir outros 1º: Se marcado essa opção aparecerá para o usuário no mobile um campo no formulário para preenchimento (opcional). Se desmarcado não aparecerá o campo para o usuário no mobile. 
+* Descrição outros: Pode ser escrito uma mensagem para que o usuário do mobile saiba o que ele deve responder, exemplo: “Informe outros riscos!”.
+* Exibir 2º outros: Pode ser exibido ate dois campos de outros no mobile, essa opção servirá para inspeções de segurança e blitz é um campo opcional. 
+* Descrição verdadeiro: Este campo o usuário do web pode definir o nome que aparecerá no mobile para resposta do usuário, exemplo: (  ) Sim ou (  ) Não ou (  ) N/A, pode ser também (  ) Verdadeiro ou (  ) Falso ou (  ) N/A, pode ainda (  ) CN ou (  ) NC ou (  ) N/A, fica a critério de cada empresa a forma de definição, basta escrever dentro deste campo.
+* Exibir não se aplica: Se marcado aparecerá uma opção a mais no mobila para o usuário marcar se para aquele formulário não se aplica nenhuma das perguntas daquele formulário, marcando essa opção as demais serão desmarcadas no mobile. Se desmarcado não aparecerá a opção no mobile para ser marcado, as perguntas terão de ser respondidas de forma obrigatória.
+* Descrição não se aplica: O usuário do web definirá o nome do campo que aparecerá no mobile para o usuário saber o que preencher, exemplo: N/A ou Não se Aplica ou Não Aplicável.
+Após o preenchimento do formulário e seleção das opções adicionais o usuário deverá clicar no botão **“Salvar”** e clicar em novo para preenchimento de novo formulário caso seja necessário.
+
+## Botões de ações: veja abaixo as funcionalidades de cada um
+
+![image](https://github.com/user-attachments/assets/41476146-2a1a-4ecb-bdfb-b1cb5a2bbe2e)
+
+* Salvar: Salva as informações preenchidas em todo o formulário
+* Consultar: Consulta as informações cadastradas no formulário
+* Novo: Abre novo formulário em branco para preenchimento das informações
+* Duplicar: Duplica as informações de um formulário preenchido, basta alterar no nome do campo “Tipo formulário”, alterar alguma lógica se preferir e salvar.
+
+## Segurança/Formulários SESMT/Grupo perguntas
+
+* Após criar os grupos de perguntas os formulários poderão ser ordenados clicando e segurando linha e pode mover a ordem, a ordem desta tela é a mesma que aparecerá no mobile para resposta.
+
+![image](https://github.com/user-attachments/assets/7848a15c-1404-426c-93f7-993aa3f96c6f)
+
+* Código: Criado de forma automática pelo sistema ID.
+* Descrição: Campo opcional, dá um nome ao grupo para facilitar as consultas posteriores
+* Tipo pergunta: Deve ser selecionado o tipo formulário para carregar as perguntas do formulário de inspeções de segurança.
+* Ativo: Só aparecerá no mobile os grupos ativos no web, pode ser desativado grupos ao invés de cancelar.
+* Perguntas/Título: Aparecerá todas as perguntas criadas para o tipo de formulário selecionado acima, o usuário deverá selecionar uma por uma e clicar em adicionar. Observar a ordem de adição, pois aparecerá no mobile na ordem que for inserido neste grupo.
+* Após adicionar todas as perguntas basta clicar no botão “Salvar”.
+
+![image](https://github.com/user-attachments/assets/a2177ea9-75c5-4f11-87bd-3255cdd1fe44)
 
 
 Treinamento
