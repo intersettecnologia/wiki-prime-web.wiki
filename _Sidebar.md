@@ -8,8 +8,8 @@
 *  [Fiscal](https://github.com/intersettecnologia/wiki-prime-web/wiki/Fiscal)
 *  Clientes
 *  Produtos
-*  Veículo
-*  Usuários
+*  [Veículo](https://github.com/intersettecnologia/wiki-prime-web/wiki/Veiculo)
+*  [Usuários](https://github.com/intersettecnologia/wiki-prime-web/wiki/Usu%C3%A1rio)
 *  Serviço
 *  Unidade Projeto
 *  Contrato Serviço
