@@ -892,16 +892,15 @@ Após o preenchimento do formulário e seleção das opções adicionais o usuá
 ![image](https://github.com/user-attachments/assets/7848a15c-1404-426c-93f7-993aa3f96c6f)
 
 * Código: Criado de forma automática pelo sistema ID.
-* Descrição: Campo opcional, dá um nome ao grupo para facilitar as consultas posteriores
 * Tipo pergunta: Deve ser selecionado o tipo formulário para carregar as perguntas do formulário de inspeções de segurança.
+* Descrição: Campo opcional, dá um nome ao grupo para facilitar as consultas posteriores
 * Ativo: Só aparecerá no mobile os grupos ativos no web, pode ser desativado grupos ao invés de cancelar.
 * Perguntas/Título: Aparecerá todas as perguntas criadas para o tipo de formulário selecionado acima, o usuário deverá selecionar uma por uma e clicar em adicionar. Observar a ordem de adição, pois aparecerá no mobile na ordem que for inserido neste grupo.
 * Após adicionar todas as perguntas basta clicar no botão “Salvar”.
 
 ![image](https://github.com/user-attachments/assets/a2177ea9-75c5-4f11-87bd-3255cdd1fe44)
 
-
-Treinamento
+## Treinamento
 (Neste menu pode ser cadastrados todos os treinamentos realizados por todas os funcionarios da empresa, pode ser inserido as evidencias, tais como lista de presença e certificados. Estes documentos podem ser enviados para o App mobile caso seja necessário.
 
 ## DDSMQ
