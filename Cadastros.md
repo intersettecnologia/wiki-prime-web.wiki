@@ -602,7 +602,17 @@ Sistema PROJ+ Offline
 
 Sistema utilizado para elaboração de projeto de rede de distribuição de enercia elétrica na tensão ate 34,5kV, deste sistema é gerado atraves de integração os orçamentos de ODI e ODD para posterior aprovação, execução, fiscalização e imobilização dos projetos/obras.
 
+Tela do prime/Asbuilt depois de executado o projeto e importado o xml
 
+![image](https://github.com/user-attachments/assets/1571d899-9e24-451a-b45f-ab07aba0419f)
+
+Tela do prime/Asbuilt materiais depois de executado o projeto e importado o xml
+
+![image](https://github.com/user-attachments/assets/cac63022-e560-4705-8c6e-f3f49cdd1658)
+
+Tela do prime/Asbuilt serviços depois de executado o projeto e importado o xml
+
+![image](https://github.com/user-attachments/assets/f9090591-e71d-48d0-b1f2-2c8e02c33e4b)
 
 
 
