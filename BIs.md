@@ -12,7 +12,7 @@
     2. Medida diciplinares
 ![image](https://github.com/user-attachments/assets/e679a76f-8507-45bc-866a-bb5aaf427815)
 
-## Gestão de Segurança## 
+## Gestão de Segurança
 ![image](https://github.com/user-attachments/assets/6b26174d-d62e-4a8a-9de5-4368b0ba03f5)
 
 * **Controle de Serviços**
