@@ -78,13 +78,11 @@
 * Produção AS
 
 ## [Construção](https://github.com/intersettecnologia/wiki-prime-web/wiki/Constru%C3%A7%C3%A3o)
-* Retirada Mat Projeto
 * [Controle de Obras](https://github.com/intersettecnologia/wiki-prime-web/wiki/Controle-de-obras)
 * [Ordem Serviço - OS](https://github.com/intersettecnologia/wiki-prime-web/wiki/Ordem-de-servi%C3%A7o)
 * [Programação Obra](https://github.com/intersettecnologia/wiki-prime-web/wiki/Programa%C3%A7%C3%A3o-de-Obras)
 * [Relatório Programação](https://github.com/intersettecnologia/wiki-prime-web/wiki/Relat%C3%B3rio-Programa%C3%A7%C3%A3o)
 * [Estoque Movimentação](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Movimenta%C3%A7%C3%A3o)
-* Estoque Detalhado
 * [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
 ## [Segurança](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT)
