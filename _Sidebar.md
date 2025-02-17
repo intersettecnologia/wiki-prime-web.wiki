@@ -85,7 +85,7 @@
 * [Relatório Programação](https://github.com/intersettecnologia/wiki-prime-web/wiki/Relat%C3%B3rio-Programa%C3%A7%C3%A3o)
 * [Estoque Movimentação](https://github.com/intersettecnologia/wiki-prime-web/wiki/Estoque-Movimenta%C3%A7%C3%A3o)
 * Estoque Detalhado
-* Gestão de Tarefas
+* [Gestão de Tarefas](https://github.com/intersettecnologia/wiki-prime-web/wiki/Gest%C3%A3o-de-Tarefas)
 
 ## [Segurança](https://github.com/intersettecnologia/wiki-prime-web/wiki/Seguran%C3%A7a-SESMT)
 * Intervenção Segura
