@@ -689,6 +689,11 @@ Botões do sistema
 * Consultar: realizar consultas de projetos no sistema, existem varios filtros que podem ser selecionados antes da consulta.
 * Novo: cadastrar novos projetos no sistema.
 
+Ordem de serviço
+
+![image](https://github.com/user-attachments/assets/fab2b988-7614-415d-a3eb-ea599dac3df4)
+
+
 
 
 
