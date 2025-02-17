@@ -137,7 +137,7 @@
 * Inspeções de segurança
 
 
-### [Inteligência Artificial]
+### [Inteligência Artificial](https://github.com/intersettecnologia/wiki-prime-web/wiki/ia)
 
 * Fiscalização através de imagens
 * Verificação de serviços executados
