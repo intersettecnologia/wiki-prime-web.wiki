@@ -30,11 +30,11 @@
 
 ### [Power BI](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs)
 
-* Gestão de RH
-* Gestão de Segurança
-* Controle de Serviços
-* Gestão de Transporte
-* Análise de Produção
+* [Gestão de RH](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs#gest%C3%A3o-de-rh)
+* [Gestão de Segurança](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs#gest%C3%A3o-de-seguran%C3%A7a)
+* [Controle de Serviços](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs#controle-de-servi%C3%A7os)
+* [Gestão de Transporte](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs#gest%C3%A3o-de-transporte)
+* [Análise de Produção](https://github.com/intersettecnologia/wiki-prime-web/wiki/BIs#controle-de-servi%C3%A7os)
 
 ### [APP - Mobile - Premium](https://github.com/intersettecnologia/wiki-prime-web/wiki/App-%E2%80%90-Mobile-Premium)
 
