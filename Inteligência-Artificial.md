@@ -1,0 +1,1 @@
+escrever sobre ia
