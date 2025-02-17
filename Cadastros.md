@@ -614,6 +614,15 @@ Tela do prime/Asbuilt serviços depois de executado o projeto e importado o xml
 
 ![image](https://github.com/user-attachments/assets/f9090591-e71d-48d0-b1f2-2c8e02c33e4b)
 
+Tela do prime/Asbuilt acerto depois de executado o projeto e importado o xml
+
+![image](https://github.com/user-attachments/assets/43b37d2e-d23c-4388-b595-76c0775e066b)
+
+Neste tela possui um resumo separando os valores de ODI - investimento, ODD - desativação e ODM - despesa (caso exista no asbuilt), alem do valor total de serviço a ser faturado/imobilizado nas ordens. Essa tela não é editável, ela é preenchida com o resultado das abas anteriores. Os dados de faturamento devem ser digitados em caso das parceiras que prestam serviços para as concessionárias, deve ser preenchida pela área de faturamento.
+
+
+
+
 
 
 
