@@ -639,6 +639,13 @@ ABA para carregar as fotos do relatório de fiscalização de campo
 
 Nesta aba ficam as fotos enviadas pelo App mobile da fiscalização de campo, as fotos vem vinculadas por ponto/localização geografica e podem ser utilizadas para auditorias ou refiscalização in loco.
 
+ABA para deixar observações
+
+![image](https://github.com/user-attachments/assets/7ee67e82-aa24-4d38-9161-5de72faab358)
+
+Neste aba pode ser inseridas observações relativas a obra/projeto.
+
+Após finalizar todos o processo da obra/projeto, tais como: asbuilt, acerto de materiais, faturamento e atualização da base geografica GIS, o mesmo deverá ter seu status alterado para encerrado, desta forma todos os dados do projeto ficarão somente para leitura, não podendo mais fazer nenhuma edição. Somente o Adm do sistema poderá retorno o status de encerrado para executado caso seja necessário, o sistema vai gravar uma autidoria para mostrar quais alterações foram feitas, tendo em vista que a base geografica já foi atualizada.
 
 
 
