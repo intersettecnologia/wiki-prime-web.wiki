@@ -620,6 +620,18 @@ Tela do prime/Asbuilt acerto depois de executado o projeto e importado o xml
 
 Neste tela possui um resumo separando os valores de ODI - investimento, ODD - desativação e ODM - despesa (caso exista no asbuilt), alem do valor total de serviço a ser faturado/imobilizado nas ordens. Essa tela não é editável, ela é preenchida com o resultado das abas anteriores. Os dados de faturamento devem ser digitados em caso das parceiras que prestam serviços para as concessionárias, deve ser preenchida pela área de faturamento.
 
+* Data faturamento: Informar a data que foi realizado o faturamento.
+* Contrato: informar o contrato que foi realizado o faturamento.
+* Tipo de ordem: selecionar a ordem que foi faturado.
+* Valor faturado: informar o valor faturado (total ou parcial por ordem).
+* Vencimento processo: informar a data de vencimento da NF faturada.
+* Clicar em + para inserir as informações na grid e depois salvar.
+
+ABA para anexar documento
+
+![image](https://github.com/user-attachments/assets/44aa551a-b6ef-4e2e-828a-52e104285003)
+
+Neste aba é possível anexar qualquer tipo de documento relativo a obra/projeto (PDF, Word, Excel, PNG, JPEG, etc...).
 
 
 
