@@ -633,6 +633,12 @@ ABA para anexar documento
 
 Neste aba é possível anexar qualquer tipo de documento relativo a obra/projeto (PDF, Word, Excel, PNG, JPEG, etc...).
 
+ABA para carregar as fotos do relatório de fiscalização de campo
+
+![image](https://github.com/user-attachments/assets/93486d93-57f9-49a5-af44-b445945b6a07)
+
+Nesta aba ficam as fotos enviadas pelo App mobile da fiscalização de campo, as fotos vem vinculadas por ponto/localização geografica e podem ser utilizadas para auditorias ou refiscalização in loco.
+
 
 
 
