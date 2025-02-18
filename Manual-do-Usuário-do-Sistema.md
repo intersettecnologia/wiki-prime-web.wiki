@@ -1053,6 +1053,11 @@ Análise de dados em tempo real para embasar a tomada de decisões estratégicas
 
 
 
+Todos os direitos reservados® 
+Interset Tecnologia - 32.310.154/0001-76
+
+
+
 
 
 
