@@ -23,4 +23,5 @@ Continuar e ser ainda mais reconhecida no mercado goiano e brasileiro, no seguim
 ![image](https://github.com/user-attachments/assets/94acdb15-cc55-4f0b-b49c-443385e13895)
 
 
-Todos os direitos reservados®
+Todos os direitos reservados® 
+Interset Tecnologia - 32.310.154/0001-76
